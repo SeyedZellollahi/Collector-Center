@@ -1,0 +1,43 @@
+{
+  "updated_at": "2025-12-14T00:00:00Z",
+  "collectors": [
+    {
+      "id": "proxy-collector",
+      "name": "Proxy-Collector",
+      "name_fa": "پروکسی‌کالکتور",
+      "description": "Automated MTProto proxies collection for Telegram",
+      "description_fa": "جمع‌آوری خودکار پروکسی‌های MTProto برای تلگرام",
+      "icon": "🛰️",
+      "category": "telegram",
+      "category_fa": "تلگرام",
+      "color": "indigo",
+      "repo_url": "https://github.com/SeyedZellollahi/Proxy-Collector",
+      "dashboard_url": "https://seyedzellollahi.github.io/Proxy-Collector/",
+      "stats_url": "https://raw.githubusercontent.com/SeyedZellollahi/Proxy-Collector/main/proxies.json",
+      "raw_url": "https://raw.githubusercontent.com/SeyedZellollahi/Proxy-Collector/main/proxies.txt",
+      "raw_label": "proxies.txt",
+      "usage_fa": "لینک `tg://` را کپی کن و در تلگرام باز کن؛ به‌صورت خودکار پنجره‌ی افزودن پروکسی باز می‌شود.",
+      "usage_en": "Copy any `tg://` link and open it in Telegram; the proxy dialog opens automatically.",
+      "tags": ["MTProto", "Telegram", "Proxy"]
+    },
+    {
+      "id": "v2ray-collector",
+      "name": "V2ray-Collector",
+      "name_fa": "وی‌۲ری‌کالکتور",
+      "description": "Automated V2Ray configs collection (VLESS, VMess, Trojan, Shadowsocks, …)",
+      "description_fa": "جمع‌آوری خودکار کانفیگ‌های V2Ray (VLESS، VMess، Trojan، Shadowsocks و…)",
+      "icon": "🚀",
+      "category": "v2ray",
+      "category_fa": "وی‌۲ری",
+      "color": "sky",
+      "repo_url": "https://github.com/SeyedZellollahi/V2ray-Collector",
+      "dashboard_url": "https://seyedzellollahi.github.io/V2ray-Collector/",
+      "stats_url": "https://raw.githubusercontent.com/SeyedZellollahi/V2ray-Collector/main/configs.json",
+      "raw_url": "https://raw.githubusercontent.com/SeyedZellollahi/V2ray-Collector/main/all_configs.txt",
+      "raw_label": "all_configs.txt",
+      "usage_fa": "لینک `all_configs.txt` را در کلاینت‌هایی مثل v2rayNG، Hiddify یا NekoBox به‌عنوان Subscription اضافه کن.",
+      "usage_en": "Add the raw URL of `all_configs.txt` as a subscription in v2rayNG, Hiddify, or NekoBox.",
+      "tags": ["V2Ray", "VLESS", "VMess", "Trojan", "Shadowsocks"]
+    }
+  ]
+}
